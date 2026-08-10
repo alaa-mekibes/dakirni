@@ -23,7 +23,7 @@ body {
   display: flex;
   flex-direction: column;
   background: linear-gradient(to top, var(--mainBg), #00464332),
-    url(../img/masjid.jpg);
+    url(../img/masjid.webp);
   background-repeat: no-repeat;
   background-position: top;
   background-size: cover;
