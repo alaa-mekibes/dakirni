@@ -1,7 +1,8 @@
 {
   "name": "ذكرني حسب الوقت",
   "short_name": "ذكرني",
-  "start_url": "https://alaa-mekibes.github.io/dakirni",
+  "start_url": "../../",
+  "scope": "../../",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#004643",

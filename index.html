@@ -21,7 +21,7 @@
      <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png">
-    <link rel="manifest" href="https://cdn.jsdelivr.net/gh/alaa-mekibes/dakirni@main/assets/js/manifest.json">
+    <link rel="manifest" href="assets/js/manifest.json">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="assets/css/all.min.css">
     <!-- Reset CSS -->
@@ -38,20 +38,32 @@
         <div class="slider">
         <article class="box">
             <h2 class="box__adkar-type"></h2>
-            <p class="box__dikr-text">يرجى قبول تحديد الموقع أو الإنتظار قليلا لتحميل الموارد</p>
+            <p class="box__dikr-text">جارٍ تحديد الوقت وتحميل الأذكار...</p>
             <span class="box__dikr-src"></span>
-            <button class="arrow arrow--left"><i class="fa-2x fa-regular fa-circle-left"></i></button>
-            <button class="arrow arrow--right"><i class="fa-2x fa-regular fa-circle-right"></i></button>
+            <button class="arrow arrow--left" aria-label="الذكر التالي"><i aria-hidden="true" class="fa-2x fa-regular fa-circle-left"></i></button>
+            <button class="arrow arrow--right" aria-label="الذكر السابق"><i aria-hidden="true" class="fa-2x fa-regular fa-circle-right"></i></button>
         </article>
         <div class="dots">
-            <button class="dots__dot dots__dot--active" attr="0"></button>
-            <button class="dots__dot" attr="1"></button>
-            <button class="dots__dot" attr="2"></button>
+            <button class="dots__dot dots__dot--active" attr="0" aria-label="الذكر الأول"></button>
+            <button class="dots__dot" attr="1" aria-label="الذكر الثاني"></button>
+            <button class="dots__dot" attr="2" aria-label="الذكر الثالث"></button>
         </div>
         </div>
+        <span class="box__status" role="status" hidden></span>
     </main>
     <footer class="footer">
-        <p><a href="https://github.com/alaa-mekibes/dakirni?tab=readme-ov-file#المصادر">المصادر</a></p>
+        <button type="button" class="footer__sources-toggle" aria-controls="sources-card" aria-expanded="false">المصادر</button>
+        <aside class="sources-card" id="sources-card" aria-label="المصادر" hidden>
+            <div class="sources-card__heading">
+                <h2>المصادر</h2>
+                <button type="button" class="sources-card__close">إغلاق</button>
+            </div>
+            <ul>
+                <li>كتاب حصن المسلم للشيخ سعيد بن علي بن وهف القحطاني</li>
+                <li><a href="https://binbaz.org.sa/" target="_blank" rel="noopener noreferrer">موقع ابن باز</a></li>
+                <li><a href="https://dorar.net/" target="_blank" rel="noopener noreferrer">موقع الدرر السنية</a></li>
+            </ul>
+        </aside>
     </footer>
     <script src="assets/js/main.js"></script>
 </body>

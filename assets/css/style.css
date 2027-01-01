@@ -130,6 +130,23 @@ body {
 .box span {
   font-size: 1.25rem;
 }
+.box__status {
+  position: fixed;
+  bottom: 5rem;
+  right: 1rem;
+  z-index: 4;
+  max-width: min(24rem, calc(100vw - 2rem));
+  box-sizing: border-box;
+  font-size: 1rem;
+  color: #fff;
+  background: var(--mainBg);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px #001e1d66;
+}
+.box__status[hidden] {
+  display: none;
+}
 .box .arrow {
   all: unset;
   position: absolute;
@@ -145,6 +162,10 @@ body {
 }
 .box .arrow--right {
   right: 1.5rem;
+}
+.box .arrow[hidden],
+.dots[hidden] {
+  display: none;
 }
 .dots {
   display: flex;
@@ -171,6 +192,11 @@ body {
 .dots .dots__dot--active {
   cursor: auto;
 }
+.box .arrow:focus-visible,
+.dots .dots__dot:focus-visible {
+  outline: 3px solid var(--btnColor);
+  outline-offset: 4px;
+}
 /* Start Footer */
 .footer {
   display: flex;
@@ -178,17 +204,75 @@ body {
   align-items: center;
   padding: var(--sectionPdding);
   color: var(--paragraphColor);
+  position: relative;
 }
-.footer p {
+.footer__sources-toggle {
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
   font-size: 1.5rem;
-  transition: var(--transition);
-  user-select: none;
-  a {
-    color: inherit;
-  }
-  &:hover {
-    color: var(--btnColor);
-  }
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+}
+.footer__sources-toggle:hover,
+.sources-card a:hover,
+.sources-card__close:hover {
+  color: var(--btnColor);
+}
+.sources-card {
+  position: absolute;
+  bottom: calc(100% + 0.5rem);
+  right: 2rem;
+  width: min(22rem, calc(100% - 4rem));
+  box-sizing: border-box;
+  z-index: 3;
+  background: var(--mainBg);
+  color: #fff;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 24px #001e1d66;
+}
+.sources-card[hidden] {
+  display: none;
+}
+.sources-card__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+.sources-card h2 {
+  font-size: 1.5rem;
+}
+.sources-card__close {
+  background: transparent;
+  color: inherit;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.125rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+}
+.sources-card ul {
+  list-style: disc;
+  padding-right: 1.25rem;
+  line-height: 1.9;
+}
+.sources-card li + li {
+  margin-top: 0.5rem;
+}
+.sources-card a {
+  color: #fff;
+  text-underline-offset: 0.2em;
+}
+.footer__sources-toggle:focus-visible,
+.sources-card button:focus-visible,
+.sources-card a:focus-visible {
+  outline: 3px solid var(--btnColor);
+  outline-offset: 3px;
 }
 
 /* Dark Mode */
