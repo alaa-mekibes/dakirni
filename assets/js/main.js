@@ -213,7 +213,7 @@ function setupSources() {
         const notice = document.querySelector(".box__status");
         notice.textContent = "تعذّر تحديد الموقع أو جلب مواقيت الصلاة. تُعرض الأذكار حسب ساعات ثابتة.";
         notice.hidden = false;
-        setTimeout(() => notice.hidden = true, 3000);
+        setTimeout(() => notice.hidden = true, 6000);
     }
 
     const slider = new SlideShow(salatTime.dikrCategorie);
